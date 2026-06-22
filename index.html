@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>공법심의 공개 모니터</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div>
+        <p class="eyebrow">Public notice monitor</p>
+        <h1>공법심의 공개 모니터</h1>
+        <p class="lede">
+          기관명, 공고 제목, 작성일, 공식 링크, 공개 요약만 표시하는 무료 정적 사이트 초안입니다.
+        </p>
+      </div>
+      <div class="source-note" aria-label="공개 범위 안내">
+        <strong>공개 정보 전용</strong>
+        <span>사내자료, 유료 기준서, 민감한 분석 내용 제외</span>
+      </div>
+    </header>
+
+    <main>
+      <section class="summary-grid" aria-label="모니터링 요약">
+        <article class="summary-tile">
+          <span class="tile-label">대상 기관</span>
+          <strong id="institutionCount">70</strong>
+          <span>Bridge Bearing 기준</span>
+        </article>
+        <article class="summary-tile">
+          <span class="tile-label">초안 공고</span>
+          <strong id="noticeCount">0</strong>
+          <span>공개 샘플 데이터</span>
+        </article>
+        <article class="summary-tile">
+          <span class="tile-label">업데이트</span>
+          <strong>매일 08:00</strong>
+          <span>통합 모니터링 기준</span>
+        </article>
+      </section>
+
+      <section class="workspace">
+        <aside class="monitor-flow" aria-label="모니터링 방식">
+          <img src="./assets/public-notice-board.svg" alt="공개 공고 모니터링 흐름 그림" />
+          <h2>비교 기준</h2>
+          <p>
+            Bridge Bearing 목록과 기관별 고시공고 페이지를 비교해 신규 공고, 양쪽 확인 항목,
+            확인 실패 기관을 구분합니다.
+          </p>
+          <ul>
+            <li>공법심의</li>
+            <li>특정공법</li>
+            <li>특허공법</li>
+            <li>기술제안서 제출</li>
+          </ul>
+        </aside>
+
+        <section class="panel" aria-labelledby="noticeHeading">
+          <div class="panel-head">
+            <div>
+              <p class="eyebrow">Latest notices</p>
+              <h2 id="noticeHeading">최근 공고 공개 샘플</h2>
+            </div>
+            <label class="search-box">
+              <span>검색</span>
+              <input id="noticeSearch" type="search" placeholder="기관명, 제목, 키워드" />
+            </label>
+          </div>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>구분</th>
+                  <th>기관</th>
+                  <th>제목</th>
+                  <th>작성일</th>
+                  <th>링크</th>
+                </tr>
+              </thead>
+              <tbody id="noticeRows"></tbody>
+            </table>
+          </div>
+        </section>
+      </section>
+
+      <section class="panel" aria-labelledby="standardHeading">
+        <div class="panel-head compact">
+          <div>
+            <p class="eyebrow">Monitoring standard</p>
+            <h2 id="standardHeading">공개 모니터링 기준</h2>
+          </div>
+        </div>
+        <div class="standard-grid">
+          <article>
+            <h3>비교 대상</h3>
+            <p>Bridge Bearing 공법심의 목록과 발주기관 고시공고 게시판을 비교합니다.</p>
+          </article>
+          <article>
+            <h3>공개 항목</h3>
+            <p>기관명, 공고 제목, 작성일, 공식 링크, 공개 가능한 요약만 표시합니다.</p>
+          </article>
+          <article>
+            <h3>알림 기준</h3>
+            <p>최근 7일 이내 신규 공고를 우선 확인하고, 중복 알림은 제외합니다.</p>
+          </article>
+          <article>
+            <h3>우선 표시</h3>
+            <p>교량받침, 신축이음, LRB, UFPS, 내진·면진·제진 관련 공고를 우선 표시합니다.</p>
+          </article>
+        </div>
+        <div class="keyword-band" aria-label="표준 키워드">
+          <span>공법</span>
+          <span>심의</span>
+          <span>특허</span>
+          <span>신기술</span>
+          <span>기술제안</span>
+          <span>공법선정</span>
+          <span>특정공법</span>
+          <span>특허공법</span>
+          <span>공법심의</span>
+        </div>
+      </section>
+
+      <section class="panel" aria-labelledby="institutionHeading">
+        <div class="panel-head compact">
+          <div>
+            <p class="eyebrow">Institution directory</p>
+            <h2 id="institutionHeading">대상 기관 사이트</h2>
+          </div>
+          <div class="filters" role="group" aria-label="기관 분류 필터">
+            <button class="filter active" data-category="전체" type="button">전체</button>
+            <button class="filter" data-category="광역지자체" type="button">광역</button>
+            <button class="filter" data-category="기초지자체" type="button">기초</button>
+            <button class="filter" data-category="공공기관" type="button">공공</button>
+            <button class="filter" data-category="중앙기관" type="button">중앙</button>
+          </div>
+        </div>
+        <div class="institution-list" id="institutionList"></div>
+      </section>
+    </main>
+
+    <footer>
+      <p>
+        이 초안은 공개 웹 게시용입니다. 사내자료, 유료 기준서, 비공개 문서는 포함하지 않습니다.
+      </p>
+    </footer>
+
+    <script src="./script.js"></script>
+  </body>
+</html>

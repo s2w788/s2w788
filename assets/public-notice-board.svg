@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 300" role="img" aria-labelledby="title desc">
+  <title id="title">공개 공고 모니터링 흐름</title>
+  <desc id="desc">공공기관 공고, 비교 검토, 공개 사이트 표시 흐름을 나타내는 그림</desc>
+  <rect width="560" height="300" fill="#f6f7f4"/>
+  <rect x="38" y="52" width="132" height="174" rx="8" fill="#ffffff" stroke="#dce1e6" stroke-width="3"/>
+  <rect x="66" y="78" width="76" height="10" rx="5" fill="#1f5f8b"/>
+  <rect x="62" y="112" width="84" height="8" rx="4" fill="#aab5bd"/>
+  <rect x="62" y="136" width="74" height="8" rx="4" fill="#aab5bd"/>
+  <rect x="62" y="160" width="92" height="8" rx="4" fill="#aab5bd"/>
+  <rect x="62" y="184" width="68" height="8" rx="4" fill="#aab5bd"/>
+  <rect x="214" y="48" width="132" height="182" rx="8" fill="#ffffff" stroke="#dce1e6" stroke-width="3"/>
+  <circle cx="280" cy="108" r="34" fill="#e6f0ee" stroke="#1d7a72" stroke-width="5"/>
+  <path d="M264 108l11 12 24-28" fill="none" stroke="#1d7a72" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="242" y="158" width="78" height="9" rx="4.5" fill="#aab5bd"/>
+  <rect x="238" y="182" width="88" height="9" rx="4.5" fill="#aab5bd"/>
+  <rect x="390" y="52" width="132" height="174" rx="8" fill="#ffffff" stroke="#dce1e6" stroke-width="3"/>
+  <rect x="416" y="80" width="80" height="50" rx="6" fill="#eef4fa" stroke="#1f5f8b" stroke-width="4"/>
+  <rect x="416" y="152" width="80" height="10" rx="5" fill="#aab5bd"/>
+  <rect x="416" y="178" width="60" height="10" rx="5" fill="#aab5bd"/>
+  <path d="M174 139h34" stroke="#a66a16" stroke-width="8" stroke-linecap="round"/>
+  <path d="M346 139h34" stroke="#a66a16" stroke-width="8" stroke-linecap="round"/>
+  <path d="M201 128l14 11-14 11" fill="none" stroke="#a66a16" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M373 128l14 11-14 11" fill="none" stroke="#a66a16" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="104" y="255" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="18" font-weight="700" fill="#18202a">기관 공고</text>
+  <text x="280" y="255" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="18" font-weight="700" fill="#18202a">비교 확인</text>
+  <text x="456" y="255" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="18" font-weight="700" fill="#18202a">공개 표시</text>
+</svg>
